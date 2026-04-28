@@ -6,6 +6,8 @@ import * as Company from "./domains/company.js";
 import * as Finance from "./domains/finance.js";
 import * as Lorem from "./domains/lorem.js";
 import * as Custom from "./domains/custom.js";
+import * as Generic from "./domains/generic.js"; 
+
 
 import {
   listLocales,
@@ -24,6 +26,7 @@ const OSFaker = {
   finance: Finance,
   lorem: Lorem,
   custom: Custom,
+  generic: Generic,
 
   // Locale controls
   listLocales,
